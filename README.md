@@ -2,6 +2,8 @@
 
 # GAME OF THRONES
 
+Inspired by Gireesh Kumar Reddy.
+
 ### A Cinematic Experience
 
 Cinematic fantasy and interactive storytelling, presented by Zyberlane.
@@ -54,6 +56,5 @@ This repository is a public showcase of the project, presenting its digital expe
 
 ## Rights & Attribution
 
-- Adapted from the original work by Gireesh Kumar Reddy, credited. Reuse permission was given by the original author and does not replace any third-party rights.
 - This is an unofficial fan project. It is not affiliated with, endorsed by or sponsored by HBO or any Game of Thrones rights holder. All related names, characters, artwork and imagery belong to their respective owners.
 - Presentation and management: Zyberlane.
