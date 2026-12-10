@@ -19,7 +19,7 @@ Cinematic fantasy and interactive storytelling, presented by Zyberlane.
 
 ## Overview
 
-Game Of Thrones is an unofficial, non-commercial fan concept with scroll-driven storytelling, fire and frost effects, interactive character chapters and video-based transitions. It is a portfolio demonstration, not an official site.
+Game Of Thrones is an unofficial, non-commercial fan tribute with scroll-driven storytelling, fire and frost effects, interactive character chapters and video-based transitions. It is a portfolio demonstration, not an official site.
 
 ## Project Details
 
